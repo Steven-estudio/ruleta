@@ -284,7 +284,7 @@ document.addEventListener("DOMContentLoaded", () => {
             // Comparamos en minúsculas y sin espacios extra para evitar errores de tipeo
             const isPrivileged = privilegedList.some(p => p.trim().toLowerCase() === item.trim().toLowerCase());
             // Si está en la lista, su peso es 1.3 (30% más). Si no, es 1.0 (normal).
-            const weight = isPrivileged ? 20 : 1.0;
+            const weight = isPrivileged ? 1.0 : 1.0;
             totalWeight += weight;
             return weight;
         });
